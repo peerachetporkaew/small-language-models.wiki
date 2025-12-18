@@ -12,6 +12,7 @@ Wiki นี้ เอาไว้เก็บรวบรวมคลังค�
 **3. องค์ความรู้ในการฝึกสอน Training/Fine-tuning technique**
 
 รวมเทคนิคการฝึกสอน LLM แบบต่าง ๆ
+* Task Specific Tuning [Link](https://github.com/peerachetporkaew/small-language-models/wiki/Task-Specific-Fine%E2%80%90tuning)
 
 **4. เครื่องมือที่ใช้ในการฝึกสอน Tools/Library**
 
