@@ -14,7 +14,7 @@ Wiki นี้ เอาไว้เก็บรวบรวมคลังค�
 รวมเทคนิคการฝึกสอน LLM แบบต่าง ๆ
 * Fine tuning Papers [Link](https://github.com/peerachetporkaew/small-language-models/wiki/Fine%E2%80%90tuning-Paper)
 * Task Specific Tuning (Application / Success case) [Link](https://github.com/peerachetporkaew/small-language-models/wiki/Task-Specific-Fine%E2%80%90tuning)
-* Thai/SEA languages LLM Pretraining Papers
+* Thai/SEA languages LLM Pretraining Papers [Link](https://github.com/peerachetporkaew/small-language-models/wiki/Thai-SEA-languages-LLM-Pretraining)
 
 **4. เครื่องมือที่ใช้ในการฝึกสอน Tools/Library**
 
