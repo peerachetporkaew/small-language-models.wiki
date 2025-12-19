@@ -18,7 +18,7 @@ Wiki นี้ เอาไว้เก็บรวบรวมคลังค�
 
 **4. เครื่องมือที่ใช้ในการฝึกสอน Tools/Library**
 
-รวมเครื่องมือสำคัญที่ใช้ในการฝึกสอน
+รวมเครื่องมือสำคัญที่ใช้ในการฝึกสอน [Link](https://github.com/peerachetporkaew/small-language-models/wiki/Tools)
 
 ---
 
