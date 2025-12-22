@@ -7,7 +7,7 @@ Wiki นี้ เอาไว้เก็บรวบรวมคลังค�
 
 **2. สถาปัตยกรรม Model Architecture**
 
-รายการเปเปอร์ รายงานเชิงเทคนิคต่าง ๆ เกี่ยวกับสถาปัตยกรรมใหม่ ๆ ด้าน Generative AI (โดยเฉพาะด้าน Text)
+รายการเปเปอร์ รายงานเชิงเทคนิคต่าง ๆ เกี่ยวกับสถาปัตยกรรมใหม่ ๆ ด้าน Generative AI (โดยเฉพาะด้าน Text) [Link](https://github.com/peerachetporkaew/small-language-models/wiki/LLM-Architectures)
 
 **3. องค์ความรู้ในการฝึกสอน Training/Fine-tuning technique**
 
