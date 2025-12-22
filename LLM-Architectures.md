@@ -1,3 +1,6 @@
+
+![LLM architecture comparison](https://substackcdn.com/image/fetch/$s_!iCn-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ae4aa85-3e22-486c-9bd9-27edc4acbf8b_3000x2093.png)
+
 ## Transformer
 
 [2017, Google] Attention is All You Need [Link](https://arxiv.org/pdf/1706.03762)
