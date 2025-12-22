@@ -13,6 +13,7 @@
 
 ## QWen
 
+[2025] Qwen3 Technical Report [Link](https://arxiv.org/abs/2505.09388)
 
 ## Deepseek
 
