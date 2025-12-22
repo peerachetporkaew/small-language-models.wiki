@@ -16,5 +16,6 @@
 
 ## Deepseek
 
+[2025] (Review) The DeepSeek Series: A Technical Overview [Link](https://martinfowler.com/articles/deepseek-papers.html)
 
 ## Mamba-Transformer
