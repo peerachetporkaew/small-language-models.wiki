@@ -1,3 +1,7 @@
+### Reinforcement Learning
+* [2025] DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning [Link](https://arxiv.org/pdf/2501.12948) [Notes](https://chatgpt.com/c/69456859-10c8-8321-a279-9b1dfda38531)
+
+
 ### Joint Embedding Predictive Architectures
 * [2025] LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures  [Link](https://arxiv.org/abs/2509.14252)
 > เพิ่มอีก Objective (Embedding distance) ลงไปในการ fine-tune นอกเหนือจาก next-token-prediction แบบปกติ ผลทำให้ improve ขึ้นทั้งในข้อมูลสังเคราะห์ และข้อมูลจริง
