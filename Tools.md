@@ -4,6 +4,12 @@
 
 > LLM Fine-tuning tool support Qwen, Deepseek, Llama etc.
 
+* [2025] Unsloth (Tutorial) [Link](https://lightning.ai/lightning-purchase-test/environments/build-a-reasoning-llm-from-scratch-using-grpo?section=featured&tab=overview)
+
+### Pretraining
+
+* [2025] Fairseq2 [Link](https://github.com/facebookresearch/fairseq2)
+
 ### Quantization
 
 
