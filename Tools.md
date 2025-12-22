@@ -1,3 +1,9 @@
+### Fine-tuning
+
+* MS-Swift [Link](https://github.com/modelscope/ms-swift)
+
+> LLM Fine-tuning tool support Qwen, Deepseek, Llama etc.
+
 ### Quantization
 
 
