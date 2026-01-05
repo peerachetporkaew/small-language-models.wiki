@@ -3,7 +3,7 @@ Wiki นี้ เอาไว้เก็บรวบรวมคลังค�
 
 **1. คลังข้อมูล Dataset**
 
-รวมรวมข้อมูลเปิดสาธารณะที่ใช้ในการฝึกสอน LLM [Link]
+รวมรวมข้อมูลเปิดสาธารณะที่ใช้ในการฝึกสอน LLM [Link](https://github.com/peerachetporkaew/small-language-models/wiki/Dataset)
 
 **2. สถาปัตยกรรม Model Architecture**
 
