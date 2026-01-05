@@ -12,6 +12,7 @@
 
 ### Quantization
 
+* [2025] vLLM [Link](https://docs.vllm.ai/projects/llm-compressor/en/latest/getting-started/compress/)
 
 ### Hardware-software co-design
 
