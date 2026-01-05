@@ -20,7 +20,7 @@ Wiki นี้ เอาไว้เก็บรวบรวมคลังค�
 
 รวมเครื่องมือสำคัญที่ใช้ในการฝึกสอน [Link](https://github.com/peerachetporkaew/small-language-models/wiki/Tools)
 
-**5. References
+**5. References**
 
 - [A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness](https://dl.acm.org/doi/10.1145/3768165)
 
