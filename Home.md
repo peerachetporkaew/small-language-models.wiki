@@ -23,7 +23,7 @@ Wiki นี้ เอาไว้เก็บรวบรวมคลังค�
 **5. References**
 
 - [A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness](https://dl.acm.org/doi/10.1145/3768165)
-
+- [DataComp-LM: In search of the next generation of training sets for language models](https://arxiv.org/abs/2406.11794)
 ---
 
 เป้าหมายของ SLM (โดยมีจำนวน Parameter ไม่เกิน 8B) ที่จะพัฒนาคือสามารถรันบน CPU / Consumer-level GPU / Edge device ได้ 
