@@ -10,6 +10,5 @@
 * [2025, ICML] Token Assorted: Mixing Latent and Text Tokens for Improved Language Model Reasoning [Link](https://openreview.net/forum?id=hYfOPXrbUr) [VAE+LLM Chatlog](https://chatgpt.com/share/6944c1d0-0e44-800c-a16a-24d142bce33a)
 > ใช้เทคนิค VQ-VAE ในการสร้าง Memory ในกับ LLM ได้ผลดีกับ Small language model ด้วย
 
-## Model Merging
-
-* Mergekits (Tool) [Link](https://github.com/arcee-ai/mergekit)
+### Model Merging
+* [2025] Mergekits (Tool) [Link](https://github.com/arcee-ai/mergekit)
