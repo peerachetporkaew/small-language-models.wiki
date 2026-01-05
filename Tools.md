@@ -8,7 +8,8 @@
 
 ### Pretraining
 
-* [2025] Fairseq2 [Link](https://github.com/facebookresearch/fairseq2)
+* [2025] Fairseq2 (Meta) [Link](https://github.com/facebookresearch/fairseq2)
+* [2025] Lingual (Meta) [Link](https://github.com/facebookresearch/lingua)
 
 ### Quantization
 
