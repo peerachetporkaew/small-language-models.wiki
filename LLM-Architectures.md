@@ -21,5 +21,8 @@
 ## Deepseek
 
 [2025] (Review) The DeepSeek Series: A Technical Overview [Link](https://martinfowler.com/articles/deepseek-papers.html)
+[2025] mHC: Manifold-Constrained Hyper-Connections [Link](https://arxiv.org/pdf/2512.24880) - Improve Transformer model
 
 ## Mamba-Transformer
+
+[2025] Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models [Link](https://arxiv.org/abs/2504.03624)
