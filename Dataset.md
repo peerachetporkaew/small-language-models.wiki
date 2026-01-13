@@ -10,3 +10,4 @@
 * Comprehensive Benchmarks for Thai Language Models (UpStage) [Link](https://github.com/UpstageAI/ThaiCLI_H6?tab=readme-ov-file)
 * WanJuan [Link](https://huggingface.co/datasets/opendatalab/WanJuan-Thai)
 * Typhoon [Link](https://opentyphoon.ai/datasets)
+* KhanomTan [Link](https://huggingface.co/datasets/wannaphong/KhanomTanLLM-pretrained-dataset)
