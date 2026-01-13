@@ -11,6 +11,8 @@
 * [2025] Unsloth (Tutorial) [Link](https://lightning.ai/lightning-purchase-test/environments/build-a-reasoning-llm-from-scratch-using-grpo?section=featured&tab=overview)
 * [2026] KTransformer: A Flexible Framework for Experiencing Cutting-edge LLM Inference/Fine-tune Optimizations
  [Link](https://github.com/kvcache-ai/ktransformers)
+* [2026] LlamaFactory [Link](https://github.com/hiyouga/LlamaFactory)
+
 ### Pretraining
 
 * [2025] Fairseq2 (Meta) [Link](https://github.com/facebookresearch/fairseq2)
