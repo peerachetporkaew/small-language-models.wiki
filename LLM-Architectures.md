@@ -22,6 +22,7 @@
 
 - [2025] (Review) The DeepSeek Series: A Technical Overview [Link](https://martinfowler.com/articles/deepseek-papers.html)
 - [2025] mHC: Manifold-Constrained Hyper-Connections [Link](https://arxiv.org/pdf/2512.24880) - Improve Transformer model
+- [2026] Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models, (EnGram) [Link](https://github.com/deepseek-ai/Engram)
 
 ## Mamba-Transformer
 
